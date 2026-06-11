@@ -1,0 +1,10 @@
+La seguridad digital es importante para proteger plataformas tecnológicas que usan 
+comunidades y procesos participativos porque mediante esta se protegen todos los 
+datos que podrían haber sido ingresados por la misma comunidad, recordemos que en el 
+mundo actual la información es una herramienta que puede ser robada y vendida a 
+personas inescrupulosas que podrían disponer de ella como se les antoje, de tal forma 
+que se podría ver afectada la toma de decisiones, puede haber suplantación de 
+identidades, etc. Esto influiría en la confianza que la comunidad haya depositado en 
+la plataforma y por tanto también se perdería credibilidad. Cuando manejamos software 
+libre como Linux se da a los administradores de las plataformas las herramientas para 
+que protejan la información de su comunidad, sus necesidades y sus intereses. 

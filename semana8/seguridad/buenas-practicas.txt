@@ -1,0 +1,3 @@
+Usar contraseñas robustas.
+Activar verificación en dos pasos.
+Evitar plataformas públicas que no protejan la información.

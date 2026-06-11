@@ -1,0 +1,10 @@
+- uname -a: Indica informacion sobre el sistema operativo, kernel, nombre del host,
+versión y arquitectura del procesador.
+whoami: Se encarga de indicar el nombre del usuario que se encuentra trabajando en 
+la terminal actualmente.
+
+Es de suma importancia conocer información del sistema cuando se administra un servidor
+porque se agilizan los procesos, no se delegan tareas sencillas solamente a los 
+ingenieros de software, cualquiera que tenga el conocimiento puede acceder 
+correctamente a la información de manera sencilla, pero sobre todo se protege la 
+información como por ejemplo al implementar parches de seguridad y evitar errores.

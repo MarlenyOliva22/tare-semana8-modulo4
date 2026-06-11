@@ -1,0 +1,7 @@
+Buenas prácticas de seguridad para plataformas digitales comunitarias:
+1. No exponer datos personales.
+2. Proteger credenciales mediante el uso de contraseñas robustas y almacenamiento
+ cifrado.
+3. Usar conexiones seguras.
+4. Monitorear actividades sospechosas mediante el registro de accesos.
+5. Limitar acceso a información sensible de acuerdo al rol de usuario.
